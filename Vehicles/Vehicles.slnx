@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Vehicles.API/Vehicles.API.csproj" />
+  <Project Path="Vehicles.Common/Vehicles.Common.csproj" />
+</Solution>
